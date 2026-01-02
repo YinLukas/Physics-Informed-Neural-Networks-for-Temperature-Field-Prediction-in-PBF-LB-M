@@ -25,3 +25,50 @@ accuracy of the ffnal predicted results by 2% – 5% within the same number of i
 ffndings of this work proves the feasibility of PINN in accurate predicting temperature ffelds
 during PBF-LB/M. The predicted temperature ffelds further enable a better process parameter
 optimization in the real manufacturing process.
+
+## 🔥 Background — Metal Additive Manufacturing
+![Metal Additive Manufacturing](Metal_addtive_manufacturing.png)
+
+---
+
+## 🧠 Heat Source Modeling
+![Heat Source Model](heat_source_model.png)
+
+---
+
+## 📐 Example Geometries
+### Rectangular Geometry
+![Rectangles](Example_rectangles.png)
+
+### Irregular Geometry
+![Irregular Geometry](Example_irregular_geometry.png)
+
+---
+
+## 🔬 PINN Model Structure
+![PINN Structure](PINN_structure.png)
+
+---
+
+## 🔄 PINN Workflow
+![PINN Workflow](PINN_workflow.png)
+
+---
+
+## 🧩 VAE + PINN Hybrid Model
+![PINN + VAE](PINN+VAE.png)
+
+---
+
+## 🧠 VAE Network Structure
+![VAE Structure](VAE_structure.png)
+
+---
+
+## ⚡ Transfer Learning Framework
+![Transfer Learning](Transfer_learning.png)
+
+---
+
+## 📄 Thesis Document
+(available in the repository)
